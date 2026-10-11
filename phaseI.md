@@ -28,4 +28,4 @@ Our heuristic evaluations showed us that Chico State Interactive Map was strong 
 
 ## Caveats
 
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+Some caveats our team recognizes is that we do not have any real user data yet, all of our personas are fictional. All members of the team are new to this field, and it is our first time performing these evaluations. One team member was absent during the creation of our initial sketches.  
