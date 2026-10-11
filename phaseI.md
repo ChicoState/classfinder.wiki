@@ -24,7 +24,7 @@ Our heuristic evaluations showed us that Chico State Interactive Map was strong 
 
 ## Conclusions
 
-!!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
+Our team discovered that existing navigation tools lack flexibility and indoor navigation, which led us to prioritize these features for ClassFinder. Based on our findings, we recommend implementing indoor navigation that allows users to find specific rooms within buildings, along with the ability to save locations of their choice for easier access. Moving forward, our team will focus on developing these features while maintaining a simple and user-friendly design.
 
 ## Caveats
 
