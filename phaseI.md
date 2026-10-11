@@ -16,7 +16,11 @@ The third research method we used was a heuristic evaluation. The team used an o
 
 ## Findings
 
-!!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
+Through competitive analysis, our team found that the demographics for individuals who would use our products is very specific. These individuals would be Chico State students, faculty, and staff. Individuals who would find ClassFinder the most useful would be those unfamiliar with the campus.  
+
+Personas and Scenarios revealed reasons why users would use our app, and what their motivations for it will be. This helps us design features that will improve their experience.  When creating these personas and scenarios we identified that students may struggle with finding unfamiliar classrooms, professors may need help navigating new buildings, and campus staff may need to locate rooms quickly. These scenarios helped us notice the need for quick classroom searches, indoor navigation, and clear directions to help users reach their destinations more efficiently. 
+
+Our heuristic evaluations showed us that Chico State Interactive Map was strong in most categories but had a serious weakness in flexibility and documentation. This allows us to design features in our application to include more customization. We found Chico State Interactive Map to be a strong navigation application for Chico State with room for improvement.  
 
 ## Conclusions
 
