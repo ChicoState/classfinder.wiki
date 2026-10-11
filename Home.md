@@ -25,7 +25,7 @@ unfamiliar with the campus. While existing navigation tools help students locate
 Initial research and design focused on **improving how Chico State students, faculty, and staff locate buildings and classrooms across campus.**
 
 - Competitive analysis revealed limitations in existing campus navigation tools:
-+ Google Maps: Reliable outdoor navigation but no indoor navigation
+\tab + Google Maps: Reliable outdoor navigation but no indoor navigation
 * Chico State Campus Map: Easy access to building locations but lacks classroom directions
 * Chico Hall Floor Plan: Indoor building layouts but limited accessibility and convenience
 - Heuristic evaluations identified strengths in interface design but also areas for improvement:
