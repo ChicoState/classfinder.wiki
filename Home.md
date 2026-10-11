@@ -8,7 +8,7 @@ unfamiliar with the campus. While existing navigation tools help students locate
 ## UX Team Members
 
 * **[Matthew Ortiz](!!!URL to Person A's published UX journal!!!)** - !!!List of Person A's primary contributions!!!
-* **[Alexis Sosa-Gomez](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
+* **[Alexis Sosa-Gomez](https://adsosagomez.github.io/ux-adsosagomez/)** - !!!List of Person B's primary contributions!!!
 * **[Donavin Cobbs](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 
 # User-Centered Design Artifacts
