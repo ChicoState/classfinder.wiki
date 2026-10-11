@@ -6,7 +6,13 @@ Chico State is a large campus with many buildings and classrooms which can make 
 
 ## Methods
 
-!!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
+When doing research for ClassFinder, we conducted various research methods to understand what our competitors have implemented in their applications and how we can improve on it. We performed our research with a UX team of three.  
+
+First, we performed a competitive analysis. We looked at three different applications and recorded their strengths, weaknesses, quality level, price, and platform. When evaluated these categories we also considered the demographics of our potential users.  
+
+Our next research method was personas and scenarios. This allows us to gain an understanding of our users and how they may interact with ClassFinder. We created fictional users. They all were given a backstory, goals, and personalities. For each persona, we gave a reason for what they would need to use ClassFinder for.  
+
+The third research method we used was a heuristic evaluation. The team used an online heuristic set and evaluated one competitor from our competitive analysis. The purpose was to understand our competitor more in depth and understand their strongest and weakest features. Chico State Interactive Map was chosen since they are focused on Chico State navigation, which our application is focused on as well. A rating from 1-10 was given for each category in the heuristic set.  Our team of three each performed an individual heuristic evaluation, then we collaborated and discussed our ratings.  
 
 ## Findings
 
