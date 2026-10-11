@@ -7,7 +7,7 @@ unfamiliar with the campus. While existing navigation tools help students locate
 
 ## UX Team Members
 
-* **[Matthew Ortiz](!!!URL to Person A's published UX journal!!!)** - !!!List of Person A's primary contributions!!!
+* **[Matthew Ortiz](https://github.com/MattOrtiz530/ux-MattOrtiz530)** - !!!List of Person A's primary contributions!!!
 * **[Alexis Sosa-Gomez](https://adsosagomez.github.io/ux-adsosagomez/)** - !!!List of Person B's primary contributions!!!
 * **[Donavin Cobbs](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 
