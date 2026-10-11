@@ -13,7 +13,7 @@ unfamiliar with the campus. While existing navigation tools help students locate
 
 # User-Centered Design Artifacts
 
-* [Personas and Scenarios](Personas And Scenarios/)
+* [Personas and Scenarios](personas/)
 * [Sketches and Diagrams](sketches/)
 * [Wireframes](#) - Coming Soon
 * [Prototype](#) - Coming Soon
