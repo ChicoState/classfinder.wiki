@@ -7,9 +7,9 @@ unfamiliar with the campus. While existing navigation tools help students locate
 
 ## UX Team Members
 
-* **[Matthew Ortiz](https://MattOrtiz530.github.io/ux-MattOrtiz530/)** - !!!List of Person A's primary contributions!!!
-* **[Alexis Sosa-Gomez](https://adsosagomez.github.io/ux-adsosagomez/)** - !!!List of Person B's primary contributions!!!
-* **[Donavin Cobbs](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
+* **[Matthew Ortiz](https://MattOrtiz530.github.io/ux-MattOrtiz530/)** - Competitive analysis, heuristic evaluation, research findings
+* **[Alexis Sosa-Gomez](https://adsosagomez.github.io/ux-adsosagomez/)** - Competitive analysis, heuristic evaluation, research findings
+* **[Donavin Cobbs](!!!URL to Person C's published UX journal!!!)** - Competitive analysis, heuristic evaluation, research findings, initial sketches
 
 # User-Centered Design Artifacts
 
