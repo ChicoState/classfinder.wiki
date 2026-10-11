@@ -2,7 +2,7 @@
 
 ## Introduction
 
-!!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
+Chico State is a large campus with many buildings and classrooms which can make finding classes difficult especially with students that are unfamiliar with the campus. While existing navigation tools help students locate buildings, they do not always provide enough information to find specific classrooms. Our project ClassFinder aims to address this problem by creating a website to locate buildings, classrooms, and receive directions to their destinations. During phase 1 our team focused on identifying the strengths and weakness of existing navigation tools, understanding the needs of potential users, and developing the initial designs for our website. 
 
 ## Methods
 
