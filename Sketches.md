@@ -18,3 +18,5 @@ Our initial sketch shows the layout and navigation features of the ClassFinder w
 6. **Saved Locations:** The sixth square shows the Saved sidebar menu, where users can view and access locations they have previously saved.
 
 7. **Indoor Map:** The seventh square shows the indoor map layout, displaying the interior of a selected building, including hallways and classroom numbers.
+
+8. **Indoor Directions:** The eighth square shows how users can receive directions to specific rooms within a building, similar to the outdoor building navigation.
