@@ -3,7 +3,7 @@
 
 ## Jake
 
-![Jake Persona](JAKE_IMAGE_URL)
+![Jake](JAKE_IMAGE_URL)
 
 Jake is an 18-year-old college student entering his first semester at Chico State. He is majoring in psychology and enjoys hiking with his two dogs. Since he has a busy schedule, he prefers not to waste time on unproductive activities.
 
