@@ -1,25 +1,25 @@
 
 # Personas
 
-## Jake
+## Persona 1
 
-![Jake](JAKE_IMAGE_URL)
+![Jake](https://github.com/user-attachments/assets/9df95f7a-0a4a-4fdf-b27e-1fe134859e26)
 
 Jake is an 18-year-old college student entering his first semester at Chico State. He is majoring in psychology and enjoys hiking with his two dogs. Since he has a busy schedule, he prefers not to waste time on unproductive activities.
 
 **Goal:** Navigate campus without missing any classes during his first semester.
 
-## Ashley 
+## Persona 2 
 
-![Ashley Persona](ASHLEY_IMAGE_URL)
+![Ashley](https://github.com/user-attachments/assets/253ce3ba-aecb-4407-a65a-002b1021cbd6)
 
 Ashley is a 45-year-old professor who previously taught in Glenn Hall but has been moved to the Behavioral and Social Sciences (BSS) building due to room repairs.
 
 **Goal:** Become familiar with her new building, including classroom locations and nearby amenities such as coffee shops and vending machines.
 
-## Charles
+## Persona 3
 
-![Charles Persona](CHARLES_IMAGE_URL)
+![Charles](https://github.com/user-attachments/assets/fd53ec57-6b0a-4d30-a73c-a59fecb5d31d)
 
 Charles is a 30-year-old IT technician at Chico State with seven years of experience. He frequently travels between buildings to resolve technical issues and has limited time between tickets.
 
