@@ -1,6 +1,6 @@
 # Sketches
 
-![Initial Sketch](<img width="5712" height="4284" alt="IMG_2406" src="https://github.com/user-attachments/assets/d7ef95fe-d053-4485-bccb-6b764278093f" />)
+![Initial Sketch](https://github.com/user-attachments/assets/d7ef95fe-d053-4485-bccb-6b764278093f)
 
 
 Our initial sketch shows the layout and navigation features of the ClassFinder website. Each square represents a different page or feature of the website.
