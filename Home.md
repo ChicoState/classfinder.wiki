@@ -9,7 +9,7 @@ unfamiliar with the campus. While existing navigation tools help students locate
 
 * **[Matthew Ortiz](https://MattOrtiz530.github.io/ux-MattOrtiz530/)** - Competitive analysis, heuristic evaluation, research findings
 * **[Alexis Sosa-Gomez](https://adsosagomez.github.io/ux-adsosagomez/)** - Competitive analysis, heuristic evaluation, research findings
-* **[Donavin Cobbs](!!!URL to Person C's published UX journal!!!)** - Competitive analysis, heuristic evaluation, research findings, initial sketches
+* **[Donavin Cobbs](https://dcobbscins468.github.io/ux-dcobbs468/)** - Competitive analysis, heuristic evaluation, research findings, initial sketches
 
 # User-Centered Design Artifacts
 
