@@ -1,7 +1,7 @@
 
 # Personas
 
-## Persona 1
+## Persona 1 - Jake
 
 ![Jake](https://github.com/user-attachments/assets/9df95f7a-0a4a-4fdf-b27e-1fe134859e26)
 
@@ -9,7 +9,7 @@ Jake is an 18-year-old college student entering his first semester at Chico Stat
 
 **Goal:** Navigate campus without missing any classes during his first semester.
 
-## Persona 2 
+## Persona 2 - Ashley
 
 ![Ashley](https://github.com/user-attachments/assets/253ce3ba-aecb-4407-a65a-002b1021cbd6)
 
@@ -17,7 +17,7 @@ Ashley is a 45-year-old professor who previously taught in Glenn Hall but has be
 
 **Goal:** Become familiar with her new building, including classroom locations and nearby amenities such as coffee shops and vending machines.
 
-## Persona 3
+## Persona 3 - Charles
 
 ![Charles](https://github.com/user-attachments/assets/fd53ec57-6b0a-4d30-a73c-a59fecb5d31d)
 
