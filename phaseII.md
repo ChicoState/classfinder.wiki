@@ -7,6 +7,13 @@ For Phase II, our team focused on improving the design of our website based on t
 ## Methods
 __Informal Feedback__
 
+Our team gathered informal feedback from a classroom of Computer Science students at Chico State during our software engineering team's demonstration of ClassFinder. Our software development team asked questions to understand users navigation preferences and identify which features will improve the experience of using our website. 
+
+The questions included: 
+1. Would you prefer having visual directions, textual directions, or both?
+1. Would you like if the site offered only the fastest route or would you like alternative routes? 
+
+
 ## Findings
 
 
