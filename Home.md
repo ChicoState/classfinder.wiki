@@ -53,7 +53,25 @@ Initial research and design focused on **improving how Chico State students, fac
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+During Phase II, our team focused on improving ClassFinder's navigation and user experience through informal feedback and cognitive walkthroughs.
+
+- Informal feedback revealed additional user preferences:
+  - Preference for both visual and textual directions
+  - Fastest route to selected destinations
+  - Accessibility options for choosing between stairs and elevators
+  - Simplified map displaying only relevant areas between starting points and destinations
+
+- Cognitive walkthroughs revealed strengths in navigation but also areas for improvement:
+  - Simple and easy-to-understand starting page
+  - Unclear transitions between outdoor and indoor navigation
+  - Lack of confirmation when selecting specific classrooms
+  - Potential confusion when searching for buildings and classrooms
+
+- Findings suggest improvements to ClassFinder's design:
+  - Clearer distinction between Building Finder and Classroom Finder
+  - Better feedback when selecting buildings and classrooms
+  - Customizable navigation options based on user preferences
+  - Simple and accessible interface for different campus users
 
 [Full phase II report](phaseII/)
 
