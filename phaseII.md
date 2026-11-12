@@ -14,6 +14,8 @@ The questions included:
 1. Would you like if the site offered only the fastest route or would you like alternative routes? 
 
 
+We also collected additional suggestions regarding accessibility, route preferences, and map design 
+
 ## Findings
 
 
