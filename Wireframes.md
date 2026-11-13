@@ -15,39 +15,32 @@ After selecting a building, the map displays a route from the user's location to
 ![Outdoor Directions](https://github.com/user-attachments/assets/7ec786bc-4d2b-4f6c-b6ca-862aa51b739a)
 
 ### 5. Indoor Navigation
-
-![Indoor Navigation](INSIDE_DIRECTIONS_IMAGE_URL)
-
 Users will be able to select a building on the outdoor map to access its indoor layout. The indoor navigation feature is intended to help users locate specific classrooms within buildings.
+![Indoor Navigation](https://github.com/user-attachments/assets/8bf4d222-f25e-454a-9712-cfa49d99be34)
 
 ### 6. Classroom Search
-
-![Classroom Search](SEARCH_INSIDE_IMAGE_URL)
-
 The indoor search feature allows users to search for specific classroom numbers within a selected building.
+![Classroom Search](https://github.com/user-attachments/assets/d457123d-0fdb-41d4-ac6f-1d7153e03a11)
+
 
 ## Additional Features
 
 ### 7. Dropdown Menu
-
-![Dropdown Menu](DROPDOWN_IMAGE_URL)
-
 The dropdown menu provides access to additional features, including Profile, Saved, and Settings.
+![Dropdown Menu](https://github.com/user-attachments/assets/1d110dcc-4e5a-4e6e-b37d-04b3372eba47)
+
 
 ### 8. Profile
-
-![Profile](PROFILE_IMAGE_URL)
-
 The profile page displays the user's account information and provides access to saved locations and account options.
+![Profile](https://github.com/user-attachments/assets/99b4568b-917d-46ec-9ba4-4b7818272041)
+
 
 ### 9. Saved Locations
-
-![Saved Locations](SAVED_IMAGE_URL)
-
 The Saved menu allows users to view and access locations they have chosen to save for easier navigation.
+![Saved Locations](https://github.com/user-attachments/assets/af6988e5-c077-4d11-be6c-ba0c26317e5e)
+
 
 ### 10. Settings
-
-![Settings](SETTINGS_IMAGE_URL)
-
 The settings page provides options for customizing the website, including location access and dark mode.
+![Settings](https://github.com/user-attachments/assets/aabca5d4-40c6-4197-9606-17d2b0213973)
+
