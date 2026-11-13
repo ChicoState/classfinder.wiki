@@ -79,6 +79,5 @@ During Phase II, our team focused on improving ClassFinder's navigation and user
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
 
 [Full phase III report](phaseIII/)
