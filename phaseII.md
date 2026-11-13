@@ -20,7 +20,7 @@ We also collected additional suggestions regarding accessibility, route preferen
 
 __Cognitive Walkthroughs__
 
-Our team used cognitive walkthroughs to evaluate how easily users could navigate ClassFinder and complete specific tasks. Two Chico State students enrolled in Usability Engineering completed our cognitive walkthrough using our wireframes, personas, and scenarios from Phase I. \
+Our team used cognitive walkthroughs to evaluate how easily users could navigate ClassFinder and complete specific tasks. Two Chico State students enrolled in Usability Engineering completed our cognitive walkthrough using our wireframes, personas, and scenarios from Phase I. 
 
 One evaluator used our "Jake" scenario, which involved locating Modoc Hall and room 205 within that hall. The other evaluator used our "Charles" scenario, which involved locating classrooms in Glenn Hall and O'Connell.
 
