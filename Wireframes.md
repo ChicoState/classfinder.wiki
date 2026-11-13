@@ -2,11 +2,15 @@
 The home page serves as the starting point for ClassFinder. Users can select the "Search to Learn" button to access the campus map and begin navigating.
 ![Home Page](https://github.com/user-attachments/assets/65c13a18-ea88-47fd-bcc2-2ff4826e8942)
 
-### 2. Outside Map Page
+### 1. Location Permission
+The location permission wireframe shows a page asking users to allow or deny access to their current location. Allowing access enables ClassFinder to provide directions based on the user's location. Users who deny access can still use the campus map and search for buildings, but would need to manually select a starting location for directions.
+
+
+### 1. Outside Map Page
 The outside map displays the campus layout with building markers and a search bar. Users can search for a building or select one directly from the map.
 ![Outside Map Page](https://github.com/user-attachments/assets/8c3de9e8-2c63-4569-a453-26f96c632f5a)
 
-### 3. Building Search
+### 1. Building Search
 The search bar allows users to enter a building name and view matching results. Users can select a building to receive directions to its location.
 ![Building Search](https://github.com/user-attachments/assets/c56917d1-6b7e-49d5-9262-890ae9fe8097)
 
