@@ -45,7 +45,7 @@ The indoor search feature allows users to search for specific classroom numbers 
 ### 8. Dropdown Menu
 The dropdown menu provides access to additional features, including Profile, Saved, and Settings.
 
-![Dropdown Menu](https://github.com/user-attachments/assets/1d110dcc-4e5a-4e6e-b37d-04b3372eba47)
+![Dropdown Menu](https://github.com/user-attachments/assets/87e80b37-d920-43f5-ad78-cd42c8564499)
 
 
 ### 9. Profile
