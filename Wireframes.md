@@ -1,3 +1,8 @@
+##Wireframe Notes
+The maps shown in our wireframes are placeholder images and do not represent the actual campus or indoor building layouts that will be used in ClassFinder. They are included to demonstrate the general layout and navigation features of the website.
+
+After discussing our design with the Software Engineering team, we decided to replace the original toggle button with the ability to select a building directly on the outdoor map to view its indoor layout. This change is not reflected in the current wireframes but will be incorporated into future designs.
+
 ### 1. Home Page
 The home page serves as the starting point for ClassFinder. Users can select the "Search to Learn" button to access the campus map and begin navigating.
 
