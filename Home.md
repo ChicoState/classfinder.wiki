@@ -16,7 +16,7 @@ unfamiliar with the campus. While existing navigation tools help students locate
 * [Personas and Scenarios](Personas-And-Scenarios/)
 * [Sketches and Diagrams](sketches/)
 * [Wireframes](WireFrames/)
-* [Prototype](#) - Coming Soon
+* [Prototype](https://www.figma.com/proto/l6B1Mtd4R9lukcKGUNTMaL/Prototype?node-id=0-1&t=oHtNpY6NSGqMvY9S-1) 
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
 
