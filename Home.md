@@ -79,5 +79,17 @@ During Phase II, our team focused on improving ClassFinder's navigation and user
 
 **Executive Summary**
 
+During Phase III, our team focused on completing ClassFinder's prototype and evaluating its usability through pilot testing.
+
+- The interactive prototype allowed participants to experience ClassFinder's main features.
+- The pilot tests helped our team understand how users interacted with the application.
+ - Both quantitative and qualitative data were collected.
+ - Participants provided feedback on searching for buildings, saving locations, getting directions, and viewing nearby locations.
+- The usability tests revealed several areas for improvement:
+ - Easier access to search options
+ - Better organization of floors and classrooms
+ - Clearer options for changing the starting location
+ - More noticeable feedback when the nearby locations list changes
+- The findings helped our team identify changes that could improve ClassFinder's overall user experience and navigation.
 
 [Full phase III report](phaseIII/)
