@@ -6,11 +6,17 @@ For Phase III our team focused on completing our prototype and conducting usabil
 ## Methods
 __Prototype__
 
-Our team designed a prototype using our previous wireframes. We designed the prototype in Figma using the Bootstrap5 library for assets.
+Our team developed an interactive prototype based on our wireframes from the previous phrase. The prototype was created in Figma using the Bootstrap 5 library for assets. We implemented interactive elements to simulate how users would navigate ClassFinder and locate classrooms. The prototype allowed us to evaluate the usability of our design.
 
 __Pilot Test__
 
+Our team conducted a pilot test before performing our formal usability tests. The purpose of the pilot test was to identify potential issues with our prototype, testing procedures, and task instructions. This allowed us to make adjustments before gathering our data. 
+
 __Usability Test__
+
+Our team conducted usability tests to evaluate how users could navigate ClassFinder and complete specific tasks using our interactive prototype. Participants signed an informed consent form. Participants were then provided with scenarios that required them to locate buildings and classrooms using the prototype, and we asked them to think out loud so we could understand their thought process. 
+
+During each test, we observed how participants interacted with the prototype, whether they successfully completed their assigned tasks, and any difficulties they encountered. The results helped us identify issues and areas where our design could be improved. 
 
 ## Findings
 
