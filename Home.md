@@ -7,8 +7,8 @@ unfamiliar with the campus. While existing navigation tools help students locate
 
 ## UX Team Members
 
-* **[Matthew Ortiz](https://MattOrtiz530.github.io/ux-MattOrtiz530/)** - Competitive analysis, heuristic evaluation, research findings, Wireframes
-* **[Alexis Sosa-Gomez](https://adsosagomez.github.io/ux-adsosagomez/)** - Competitive analysis, heuristic evaluation, research findings, Wireframes
+* **[Matthew Ortiz](https://MattOrtiz530.github.io/ux-MattOrtiz530/)** - Competitive analysis, heuristic evaluation, research findings, Wireframes, Prototype
+* **[Alexis Sosa-Gomez](https://adsosagomez.github.io/ux-adsosagomez/)** - Competitive analysis, heuristic evaluation, research findings, Wireframes, Prototype
 * **[Donavin Cobbs](https://dcobbscins468.github.io/ux-dcobbs468/)** - Competitive analysis, heuristic evaluation, research findings, initial sketches, Wireframes
 
 # User-Centered Design Artifacts
