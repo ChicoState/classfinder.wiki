@@ -43,6 +43,8 @@ Our usability tests revealed several strengths and weaknesses in ClassFinder's d
 
 Participants generally found the minimalistic design to understand. However, some participants experienced difficulties with navigating off of the main page. 
 
+The data for our test can be found [here(https://docs.google.com/spreadsheets/d/1fQ12xp7Dd28zfTczM2kGAaVkHeaEd4DnkP8bFfnwTjU/edit?gid=0#gid=0)]
+
 ## Conclusion
 
 ## Caveats
