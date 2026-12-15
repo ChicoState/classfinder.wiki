@@ -49,5 +49,11 @@ The data for our test can be found on the following [spreadsheet](https://docs.g
 
 ## Conclusion
 
+Based on our findings, ClassFinder's overall design was effective in getting users to locate buildings and classrooms, with five of the six participants successfully completing all assigned tasks. Participants generally found the minimalistic design easy to understand, suggesting that the overall layout and simplicity of the interface should remain unchanged.
+
+However, our findings also revealed areas where navigation could be improved. Some participants experienced difficulties navigating away from the main page, exposing the need for clearer flow and more recognizable interactive elements. Our team recommends improving these features while maintaining the simplicity of the current design.
+
+These changes could improve the overall user experience and allow users to navigate ClassFinder more efficiently.
+
 ## Caveats
 Some caveats our team recognizes are the small number of participants and the limitations of our prototype. Since we had a small number of participants, our findings may not represent all potential users at Chico State. Another limitation was that not all features in our Figma prototype worked as they would in an actual app. Because of this, some features had limited functionality and may not reflect how users would interact with the actual app. Having more participants in future usability tests could help us gather more feedback and identify additional areas for improvement.
