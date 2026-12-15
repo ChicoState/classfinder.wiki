@@ -1,5 +1,7 @@
 # Phase III: Usability Evaluation
 
+[Protocol Script] (https://docs.google.com/document/d/1JLhOcqRP-w5PkLm50i-YZUgJw1dI1BD4UHvfLIIzbDg/edit?tab=t.0)
+
 ## Introduction
 For Phase III our team focused on completing our prototype and conducting usability tests. We created a usability testing protocol that guided us through each testing session and helped us collect data. The goal was to see how users interacted with our campus navigation app, identify any difficulties they experienced while completing tasks, and gather feedback. Based on our findings, we were able to identify what worked well and what areas of our design could be improved.
 
