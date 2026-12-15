@@ -4,6 +4,11 @@
 For Phase III our team focused on completing our prototype and conducting usability tests. We created a usability testing protocol that guided us through each testing session and helped us collect data. The goal was to see how users interacted with our campus navigation app, identify any difficulties they experienced while completing tasks, and gather feedback. Based on our findings, we were able to identify what worked well and what areas of our design could be improved.
 
 ## Methods
+__Prototype__
+
+__Pilot Test__
+
+__Usability Test__
 
 ## Findings
 
