@@ -79,17 +79,18 @@ During Phase II, our team focused on improving ClassFinder's navigation and user
 
 **Executive Summary**
 
-During Phase III, our team focused on completing ClassFinder's prototype and evaluating its usability through pilot testing.
+During Phase III, our team focused on completing ClassFinder's interactive prototype and evaluating its usability.
 
-- The interactive prototype allowed participants to experience ClassFinder's main features.
-- The pilot tests helped our team understand how users interacted with the application.
- - Both quantitative and qualitative data were collected.
- - Participants provided feedback on searching for buildings, saving locations, getting directions, and viewing nearby locations.
-- The usability tests revealed several areas for improvement:
- - Easier access to search options
- - Better organization of floors and classrooms
- - Clearer options for changing the starting location
- - More noticeable feedback when the nearby locations list changes
-- The findings helped our team identify changes that could improve ClassFinder's overall user experience and navigation.
+- The **interactive prototype** allowed users to experience ClassFinder's main features and functionality.
+- Our team conducted a **pilot test** to identify any issues with the prototype and usability testing protocol before testing with participants.
+- Our team conducted **usability tests** with participants to evaluate their experience with ClassFinder.
+  - We collected both **quantitative and qualitative data**.
+  - Participants provided feedback on the application's navigation, features, and ease of use.
+- Usability testing revealed several **areas for improvement**:
+  - Easier access to search options
+  - Better organization of floors and classrooms within buildings
+  - Clearer options for changing the starting location
+  - More noticeable feedback when the nearby locations list changes
+- The findings helped our team better understand user preferences and identify improvements to ClassFinder's overall **user experience**.
 
 [Full phase III report](phaseIII/)
