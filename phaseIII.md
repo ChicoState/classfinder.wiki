@@ -33,6 +33,16 @@ Questions for users:
 
 ## Findings
 
+__Pilot Test__
+
+The pilot test allowed our team to identify potential issues with our prototype and testing procedures before conducting our usability tests. During the pilot test, we identified non-clickable options and designs that appeared confusing. Based on these findings, our team made adjustments to those pages before gathering data from participants.
+
+__Usability Test__
+
+Our usability tests revealed several strengths and weaknesses in ClassFinder's design. Of the six participants, 5 completed all assigned tasks. One participant failed 1 task. 
+
+Participants generally found the minimalistic design to understand. However, some participants experienced difficulties with navigating off of the main page. 
+
 ## Conclusion
 
 ## Caveats
