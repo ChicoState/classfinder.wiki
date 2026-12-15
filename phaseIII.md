@@ -41,7 +41,7 @@ __Usability Test__
 
 Our usability tests revealed several strengths and weaknesses in ClassFinder's design. Of the six participants, 5 completed all assigned tasks. One participant failed 1 task. 
 
-Participants generally found the minimalistic design to understand. However, some participants experienced difficulties with navigating off of the main page. 
+Participants generally found the minimalistic design easy to understand. However, some participants experienced difficulties with navigating off of the main page. 
 
 The data for our test can be found on the following [spreadsheet](https://docs.google.com/spreadsheets/d/1fQ12xp7Dd28zfTczM2kGAaVkHeaEd4DnkP8bFfnwTjU/edit?gid=0#gid=0)
 
