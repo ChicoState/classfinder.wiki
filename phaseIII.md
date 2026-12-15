@@ -6,6 +6,8 @@ For Phase III our team focused on completing our prototype and conducting usabil
 ## Methods
 __Prototype__
 
+Our team designed a prototype using our previous wireframes. We designed the prototype in Figma using the Bootstrap5 library for assets.
+
 __Pilot Test__
 
 __Usability Test__
